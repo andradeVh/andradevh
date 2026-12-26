@@ -32,8 +32,7 @@ Atualmente, atuo como pesquisador/desenvolvedor no projeto institucional:
 
 ## Linguagens mais utilizadas
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=andradeVh&layout=compact&theme=tokyonight&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
-<div align="center">
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=andradeVh&layout=compact&theme=tokyonight&langs_count=8)](https://github.com/readme-tools/github-readme-stats)
 
 ---
 
